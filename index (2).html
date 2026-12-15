@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WISE Nigeria | Safety, rights and a voice for women in Northern Nigeria</title>
+<meta name="description" content="WISE Nigeria provides safe space, advocacy and support for marginalized women in Northern Nigeria. Draft homepage.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--indigo:#231a5c;--ink:#14102e;--paper:#f6f4fb;--white:#fff;--thread:#c2185b;--gold:#e9a820;--muted:#5d5878;--line:#dcd7ec}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:17px/1.6 Figtree,system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.1;letter-spacing:-.01em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.stitch{height:14px;background:linear-gradient(135deg,var(--thread) 25%,transparent 25%) -7px 0/14px 14px,linear-gradient(225deg,var(--thread) 25%,transparent 25%) -7px 0/14px 14px,linear-gradient(315deg,var(--gold) 25%,transparent 25%) 0 0/14px 14px,linear-gradient(45deg,var(--gold) 25%,transparent 25%) 0 0/14px 14px;background-color:var(--indigo)}
+header{background:var(--indigo);color:var(--white)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px;flex-wrap:wrap}
+.brand{font:800 26px Fraunces,serif;text-decoration:none}
+nav{display:flex;gap:20px;flex-wrap:wrap;font-size:15px}
+nav a{text-decoration:none;opacity:.9}
+nav a:hover{text-decoration:underline;opacity:1}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:700;text-decoration:none;background:var(--gold);color:var(--ink)}
+.btn:hover{background:var(--white)}
+.btn.line{background:transparent;color:var(--white);border:2px solid var(--white)}
+.btn.line:hover{background:var(--white);color:var(--indigo)}
+.hero{background:var(--indigo);color:var(--white);padding:72px 0 88px}
+.hero h1{font-size:clamp(40px,7vw,80px);font-weight:800;max-width:15ch}
+.hero p{max-width:52ch;margin:24px 0 32px;font-size:20px;opacity:.92}
+.hero .row{display:flex;gap:14px;flex-wrap:wrap}
+section{padding:72px 0}
+h2{font-size:clamp(30px,4vw,44px);font-weight:800;margin-bottom:16px}
+.lead{max-width:62ch;color:var(--muted);margin-bottom:36px}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:28px}
+.card h3{font-size:24px;margin-bottom:10px}
+.card p{color:var(--muted);margin-bottom:18px}
+.card a.go{font-weight:700;color:var(--thread)}
+.themes{display:grid;gap:0;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border-top:3px solid var(--indigo)}
+.themes div{padding:24px 20px 24px 0;border-bottom:1px solid var(--line)}
+.themes h3{font-size:22px;margin-bottom:6px}
+.themes p{color:var(--muted);font-size:15px}
+.story{background:var(--white)}
+.story .cols{display:grid;gap:40px;grid-template-columns:1fr 1fr}
+.story p{margin-bottom:16px;max-width:60ch}
+.stats{background:var(--indigo);color:var(--white)}
+.stats .grid{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.stats strong{display:block;font:800 clamp(40px,6vw,64px) Fraunces,serif;color:var(--gold)}
+.stats span{opacity:.9}
+.note{font-size:14px;opacity:.7;margin-top:24px}
+.post{display:block;text-decoration:none;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:28px}
+.post:hover{border-color:var(--thread)}
+.post time{font-size:14px;color:var(--muted)}
+.post h3{font-size:24px;margin:8px 0}
+.post p{color:var(--muted)}
+.event{display:flex;gap:24px;align-items:center;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:28px;flex-wrap:wrap}
+.event .date{font:800 44px Fraunces,serif;color:var(--thread);min-width:90px}
+.join{background:var(--paper)}
+footer{background:var(--ink);color:#d6d2ea;padding:48px 0;font-size:15px}
+footer .grid{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+footer h3{font:700 17px Figtree,sans-serif;color:var(--white);margin-bottom:10px}
+footer a{display:block;margin-bottom:6px;text-decoration:none}
+footer a:hover{text-decoration:underline}
+@media(max-width:720px){.story .cols{grid-template-columns:1fr}.hero{padding:48px 0 56px}section{padding:52px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">WISE Nigeria</a>
+    <nav aria-label="Main">
+      <a href="#work">Our work</a><a href="#story">About us</a><a href="#news">Blog</a><a href="#events">Events</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="#help">Donate now</a>
+  </div>
+</header>
+<div class="stitch" aria-hidden="true"></div>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <h1>Safety, rights and a voice for women in Northern Nigeria.</h1>
+    <p>We provide a safe space free from discrimination, violence, harassment, stigma and imprisonment because of who a person is and how they express it.</p>
+    <div class="row">
+      <a class="btn" href="#help">Donate now</a>
+      <a class="btn line" href="https://wisenigeriainitiative.org/volunteer-form/">Volunteer with us</a>
+    </div>
+  </div>
+</div>
+
+<section class="join" id="help">
+  <div class="wrap">
+    <h2>Three ways to stand with us</h2>
+    <p class="lead">Every contribution funds advocacy, safe spaces and lasting change for marginalized women across Northern Nigeria.</p>
+    <div class="grid">
+      <div class="card"><h3>Volunteer</h3><p>Join a movement that empowers marginalized women, promotes equality and drives social change.</p><a class="go" href="https://wisenigeriainitiative.org/volunteer-form/">Sign up to volunteer</a></div>
+      <div class="card"><h3>Give once</h3><p>A quick donation helps keep safe spaces open and advocacy moving.</p><a class="go" href="#">Donate now (link to add)</a></div>
+      <div class="card"><h3>Partner with us</h3><p>Sponsor a program, fundraise for WISE, give as a company or leave a legacy.</p><a class="go" href="#contact">Talk to our team</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <h2>What we work on</h2>
+    <p class="lead">Five areas of work, each built around what marginalized women in the north tell us they need.</p>
+    <div class="themes">
+      <div><h3>Stakeholder engagement</h3><p>Working with religious leaders, policymakers and communities.</p></div>
+      <div><h3>Women’s empowerment</h3><p>Knowledge, leadership and confidence to make decisions about their own lives.</p></div>
+      <div><h3>SRHR</h3><p>Sexual and reproductive health and rights, and bodily autonomy.</p></div>
+      <div><h3>Legal redress</h3><p>Paths to justice when rights are violated.</p></div>
+      <div><h3>Safehouse operations</h3><p>Protection services for people who are not safe at home.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="story" id="story">
+  <div class="wrap">
+    <h2>Why WISE exists</h2>
+    <div class="cols">
+      <div>
+        <p>WISE was founded in 2014 in response to the layers of oppression marginalized women face in Northern Nigeria.</p>
+        <p>Mainstream women’s rights and human rights programs keep leaving these women out. We exist to close that gap.</p>
+      </div>
+      <div>
+        <p>Through capacity building, engagement with stakeholders and policymakers, grassroots organizing and storytelling, we make their lived experiences visible and human.</p>
+        <p>Because the context here is deeply religious and cultural, we build intersectionality and Communications for Development into every program we plan and fund.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="stats" aria-label="Our reach">
+  <div class="wrap">
+    <h2>Our reach</h2>
+    <div class="grid">
+      <div><strong>—</strong><span>Girls and women impacted</span></div>
+      <div><strong>—</strong><span>Volunteers</span></div>
+      <div><strong>—</strong><span>Campaigns running</span></div>
+      <div><strong>—</strong><span>Locations</span></div>
+    </div>
+    <p class="note">Draft: add confirmed figures before this goes public.</p>
+  </div>
+</section>
+
+<section id="news">
+  <div class="wrap">
+    <h2>News and articles</h2>
+    <p class="lead">Updates, stories and analysis from our work.</p>
+    <div class="grid">
+      <a class="post" href="https://wisenigeriainitiative.org/2026/11/07/vote-wisely-why-your-vote-matters-nigeria/"><time datetime="2026-11-07">November 7, 2026</time><h3>Nobody is coming: why your vote matters beyond Election Day in Nigeria</h3><p>We talk about voting as though it begins and ends with collecting a PVC.</p></a>
+      <a class="post" href="https://wisenigeriainitiative.org/2026/06/11/safehouse-operations-and-protection-services/"><time datetime="2026-06-11">June 11, 2026</time><h3>Safehouse operations and protection services</h3><p>How our safehouse kept operating as a critical protection service through the first quarter of 2026.</p></a>
+    </div>
+  </div>
+</section>
+
+<section id="events" style="padding-top:0">
+  <div class="wrap">
+    <h2>Upcoming events</h2>
+    <div class="event">
+      <div class="date">Soon</div>
+      <div><h3>Majalisar WISE</h3><p style="color:var(--muted)">Our online community conversation series. Add the next date and registration link here.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<div class="stitch" aria-hidden="true"></div>
+<footer id="contact">
+  <div class="wrap grid">
+    <div><h3>WISE Nigeria</h3><p>Women Initiative for Sustainable Empowerment and Equality.</p></div>
+    <div><h3>Contact</h3><p>Kano, Nigeria</p><a href="tel:+2348164843334">+234 816 484 3334</a><p>Sunday to Friday, 8:00 AM to 3:00 PM</p></div>
+    <div><h3>Follow</h3><a href="https://www.instagram.com/wise.nigeria">Instagram</a><a href="https://www.facebook.com/share/1FUWewLqZ6/">Facebook</a><a href="https://www.linkedin.com/company/women-initiative-for-sustainable-empowerment-and-equality-wise-nigeria/">LinkedIn</a><a href="https://bsky.app/profile/wise-nigeria.bsky.social">Bluesky</a></div>
+    <div><h3>Accountability</h3><a href="#">Reporting and safeguarding</a><a href="https://wisenigeriainitiative.org/privacy-policy/">Privacy policy</a><a href="https://wisenigeriainitiative.org/faq/">FAQ</a></div>
+  </div>
+</footer>
+</body>
+</html>
